@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"shared/components/WysiwygEditor.tsx -> react-quill\":{\"id\":\"shared/components/WysiwygEditor.tsx -> react-quill\",\"files\":[\"static/chunks/_app-pages-browser_node_modules_react-quill_lib_index_js.js\"]}}"

@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 전역 배경/글꼴 기본값 */
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* React Quill 기본 테마 보정 (Tailwind와 조화) */
+.ql-toolbar {
+  @apply rounded-t-lg border border-gray-200 bg-white;
+}
+
+.ql-container {
+  @apply rounded-b-lg border border-t-0 border-gray-200 bg-white;
+}
